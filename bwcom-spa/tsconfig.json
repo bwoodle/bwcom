@@ -11,8 +11,7 @@
     "noEmit": true,
     "jsx": "react-jsx",
     "strict": true,
-    "types": ["vite/client"],
-    "baseUrl": "./src"
+    "types": ["vite/client"]
   },
   "include": ["src"]
 }
