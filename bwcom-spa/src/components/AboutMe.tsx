@@ -89,21 +89,22 @@ const AboutMe: React.FC = () => {
         <section>
           <SpaceBetween direction="vertical" size="s">
             <Header variant="h2">About Me</Header>
+            <p>Hi, I&apos;m Brent 👋</p>
             <p>
-              I grew up in Omaha, Nebraska, and earned my degree in Computer
-              Science with a minor in Mathematics from the University of
-              Nebraska at Omaha. Shortly after college, I headed south to
-              Dallas, which has been home for the past 17 years and counting.
-            </p>
-            <p>
-              I met my wife, Natalie, the most on-brand way possible: at a
-              running club (TNSR). We had a Schnauzer (Gilbert), purchased our
-              first home in Carrollton, and got married at the Filter Building
-              at White Rock Lake on November 18, 2016. Our son, Preston, arrived
-              in 2019, followed by our daughter, Leighton, in 2021. During early
-              COVID, we moved to Allen, TX to split the difference between our
-              offices in Plano and Frisco. Since then, we’ve both begun working
-              from home.
+              I grew up in Omaha and studied Computer Science and Mathematics at
+              UNO. Shortly after college, I moved to Dallas, which has been home
+              since 2009. I met my wife, Natalie, at a TNSR New Year&apos;s 2014
+              running club party, and we got married at the Filter Building on
+              White Rock Lake in 2016. We have two kids, Preston and Leighton,
+              and for now we&apos;re settled in Allen, Texas. We&apos;ve done a
+              lot of traveling and exploring as a family. A few of our favorite
+              trips include Florida beach vacations, Christmas trips to
+              Northwest Arkansas, and staycations at the Gaylord Texan.
+              We&apos;ve also become cruise junkies. We enjoyed Disney Magic on
+              my 40th birthday after the 2025 Houston Marathon, joined
+              Natalie&apos;s family on a Princess cruise to Alaska in summer
+              2025, and spent Thanksgiving on a ship in both 2016 (our
+              honeymoon) and 2026 (as a family of four).
             </p>
             <p>
               At heart, I’m someone who enjoys the grind of a stable routine and
@@ -151,8 +152,10 @@ const AboutMe: React.FC = () => {
               Marathon, where I ran my first marathon PB since 2018, finishing
               in 2:27:50 at age 41. I was 72nd overall, 2nd in the men’s 40–44
               age group, and 7th in the open division out of 60,000 runners.
-              That result was a major confidence boost and reinforced that I can
-              still improve in my 40s with the right training and execution.
+              Since then, I&apos;ve run my first trail marathon in Paris, Texas,
+              and competed at the Chicago Marathon in October 2026. Right now,
+              I&apos;m on a break from serious running, but I expect to return
+              to training and racing in the near future.
             </p>
           </SpaceBetween>
         </section>
@@ -184,14 +187,27 @@ const AboutMe: React.FC = () => {
               who traditionally relied on on-premises deployments.
             </p>
             <p>
-              More recently, I’ve returned to a Principal Software Engineer role
-              building Axon, the LLM-backed intelligence layer for Rhapsody’s
-              LLM chat and agentic features. Our stack includes LangGraph,
-              FastAPI, and Langfuse, all hosted on AWS. This is a team that
-              genuinely embraces the DevOps mindset—focusing on delivering value
-              quickly and safely. This is the first time in my career
-              where I&apos;ve been in a role where my team and I can ship
-              something from idea to production in a single day.
+              I spent 2025 at Rhapsody building Axon, the LLM-backed
+              intelligence layer for Rhapsody’s LLM chat and agentic features.
+              Our stack was built on LangGraph, FastAPI, Next.js, and Langfuse,
+              all hosted on AWS. This was one of my most fulfilling and
+              rewarding experiences, working with a team that genuinely embraced
+              the DevOps mindset. During this year we really accelerated
+              delivery with parallel agentic development and the beginnings of a
+              software factory. We were able to deliver features to the market
+              nearly as quickly as we could design them. This was the first time
+              in my career where I was able to build an idea and ship it to
+              production in a single day.
+            </p>
+            <p>
+              In September 2026, I made the leap to leave a company I had been
+              with for nearly 17 years. I had the opportunity to work with an
+              old friend and mentor at a much larger scale at Jeppesen
+              ForeFlight. In my current role, I&apos;m an engineering manager
+              building the Developer Experience platform. I&apos;m building the
+              tools and systems that support about 1,000 engineers across the
+              organization (and world) who build industry-leading aviation
+              software.
             </p>
           </SpaceBetween>
         </section>
